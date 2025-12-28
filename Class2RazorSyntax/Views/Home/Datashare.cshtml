@@ -1,0 +1,18 @@
+﻿<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1>Data Sharing Objects</h1>
+            
+            <h2>ViewData</h2>
+            <p>Nmae is @ViewData["name"]</p>
+            <h2>ViewBag</h2>
+            <p>Designation is @ViewBag.designation</p>
+            <p>Cnic is @TempData["cnic"]</p>
+
+            @foreach (var item in ViewBag.data)
+            {
+                <p>Employee Name is : @item</p>
+            }
+        </div>
+    </div>
+</div>

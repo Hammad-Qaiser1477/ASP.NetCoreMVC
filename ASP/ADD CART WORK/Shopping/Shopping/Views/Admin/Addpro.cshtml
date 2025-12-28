@@ -1,0 +1,113 @@
+﻿@model Shopping.Models.Product;
+
+@{
+    Layout = "_AdminLayout";
+}
+
+
+<div class="container-fluid">
+    <div class="row">
+
+
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title">Add Product here..</h4>
+                    <div class="basic-form">
+                        <form asp-controller="Admin" asp-action="Addpro" method="post" enctype="multipart/form-data">
+                            <div class="form-row">
+
+                                <div class="form-group col-md-12">
+                                    <label>Product Name : </label>
+                                    <input type="text" class="form-control" placeholder="Name" asp-for="ProName">
+                                    <span class="text-danger" asp-validation-for="ProName"></span>
+                                </div> 
+                                
+                                <div class="form-group col-md-12">
+                                    <label>Product Desciption : </label>
+                                    <textarea type="text" class="form-control" placeholder="Description" asp-for="ProDesc"></textarea>
+                                  
+                                    <span class="text-danger" asp-validation-for="ProDesc"></span>
+                                </div>
+
+                                   <div class="form-group col-md-12">
+                                    <label>Product Price : </label>
+                                    <input type="text" class="form-control" placeholder="Price" asp-for="ProPrice">
+                                    <span class="text-danger" asp-validation-for="ProPrice"></span>
+                                </div>
+
+                            <div class="form-group col-md-12">
+                                    <label>Category</label>
+                                    <select  class="form-control" asp-for="CatidFk">     
+                                        <option value="0">Select category</option>
+                                        @foreach (var item in ViewBag.catdata)
+                                        {
+                                            <option value="@item.CatId">@item.CatName</option>
+
+                                        }
+                                                       
+
+
+                                    </select>
+                                </div>
+
+                                   <div class="form-group col-md-12">
+                                    <label>Product Img : </label>
+                                    <input type="file" class="form-control" placeholder="Image" asp-for="ProImg">
+                                    <span class="text-danger" asp-validation-for="ProImg"></span>
+                                </div>
+
+
+
+
+                            </div>
+                            @*   <div class="form-group">
+                            <label>Address</label>
+                            <input type="text" class="form-control" placeholder="1234 Main St">
+                            </div>
+                            <div class="form-group">
+                            <label>Address 2</label>
+                            <input type="text" class="form-control" placeholder="Apartment, studio, or floor">
+                            </div>
+                            <div class="form-row">
+                            <div class="form-group col-md-6">
+                            <label>City</label>
+                            <input type="text" class="form-control">
+                            </div>
+                            <div class="form-group col-md-4">
+                            <label>State</label>
+                            <select id="inputState" class="form-control">
+                            <option selected="selected">Choose...</option>
+                            <option>Option 1</option>
+                            <option>Option 2</option>
+                            <option>Option 3</option>
+                            </select>
+                            </div>
+                            <div class="form-group col-md-2">
+                            <label>Zip</label>
+                            <input type="text" class="form-control">
+                            </div>
+                            </div>
+                            <div class="form-group">
+                            <div class="form-check">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-label">Check me out</label>
+                            </div>
+                            </div>
+
+                            *@
+                            <button type="submit" class="btn btn-dark">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+</div>
+
+
+
+

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Class3_Models.props" />
+</Project>

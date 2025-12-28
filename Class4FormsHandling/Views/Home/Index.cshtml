@@ -1,0 +1,42 @@
+﻿@model Class4FormsHandling.Models.Employee
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1 class="text-warning" style="font-weight:bolder">Employee Form</h1>
+            <form method="post" asp-controller="Home" asp-action="Index">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name:</label>
+                    <input type="text" id="name" asp-for="name" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="designation" class="form-label">Designation:</label>
+                    <input type="text" id="designation" asp-for="designation" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="age" class="form-label">Age:</label>
+                    <input type="number" id="age" asp-for="age" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="city" class="form-label">City:</label>
+                   <select class="form-control" asp-for="city" asp-items="Html.GetEnumSelectList<city>()">
+                       <option value="0">Choose City</option>
+                   </select>
+                </div>
+                <button type="submit" class="btn btn-warning">Submit</button>
+            </form>
+        </div>
+
+       
+</div>
+    <div class="col-md-6 mt-5">
+        <h1 class="mt-5">Employee Data</h1>
+
+        <p>Employee Name is : @ViewBag.name</p>
+        <p>Employee Age is : @ViewBag.Age</p>
+        <p>Employee Designation is : @ViewBag.designation</p>
+        <p>Employee City is : @ViewBag.city</p>
+    </div>

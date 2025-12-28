@@ -1,0 +1,91 @@
+﻿@{
+	Layout = "_Layout";
+}
+
+
+<section class="single-product">
+	<div class="container">
+		<div class="row">
+			<div class="col-md-6">
+				<ol class="breadcrumb">
+					<li><a href="index.html">Home</a></li>
+					<li><a href="shop.html">Shop</a></li>
+					<li class="active">Single Product</li>
+				</ol>
+			</div>
+			<div class="col-md-6">
+				<ol class="product-pagination text-right">
+					<li><a href="blog-left-sidebar.html"><i class="tf-ion-ios-arrow-left"></i> Next </a></li>
+					<li><a href="blog-left-sidebar.html">Preview <i class="tf-ion-ios-arrow-right"></i></a></li>
+				</ol>
+			</div>
+		</div>
+		<div class="row mt-20">
+
+
+			@foreach (var item in ViewBag.pro)
+			{
+				
+			
+			<div class="col-md-5">
+				<div class="single-product-slider">
+					<div id='carousel-custom' class='carousel slide' data-ride='carousel'>
+						<div class='carousel-outer'>
+							<!-- me art lab slider -->
+							<div class='carousel-inner '>
+								<div class='item active'>
+										<img src='~/upl_images/@item.ProImg' alt='' data-zoom-image="images/shop/single-products/product-1.jpg" />
+								</div>
+								
+
+							</div>
+
+							<!-- sag sol -->
+						
+						</div>
+
+						<!-- thumb -->
+					
+					</div>
+				</div>
+			</div>
+			<div class="col-md-7">
+				<div class="single-product-details">
+						<h2>@item.ProName</h2>
+						<p class="product-price">$@item.ProPrice </p>
+
+					<p class="product-description mt-20">
+							@item.ProDesc
+					</p>
+
+                        <div class="product-category">
+                            <span>Categories:</span>
+                            <ul>
+
+                                <li>@item.CatName</li>
+                            </ul>
+                        </div>
+
+						<form method="post" asp-action="cart">
+						<!--Hidden id feild create-->
+							<input type="hidden" name="pid" value="@item.ProId" />
+							<div class="product-quantity">
+								<span>Quantity:</span>
+								<div class="product-quantity-slider">
+									<input  type="text" value="1" id="qty" min="1" step="1" name="pqty">
+								</div>
+							</div>
+
+							<input type="submit" class="btn btn-main mt-20" value="Add To Cart" />
+						
+                        </form>
+
+				</div>
+			</div>
+            }
+		
+		
+		</div>
+		
+	</div>
+</section>

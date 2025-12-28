@@ -1,0 +1,30 @@
+﻿@model Student
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<h1>Edit Student</h1>
+
+<form method="post">
+
+    <div class="form-floating mb-3">
+        <input type="hidden" asp-for="StdId" />
+        <input type="text" asp-for="StdName" class="form-control" />
+        <label for="name" asp-for="StdName"></label>
+        <span asp-validation-for="StdName" style="color:red"></span>
+    </div>
+    <div class="form-floating mb-3">
+        <input type="number" asp-for="StdAge" class="form-control" />
+        <label for="age" asp-for="StdAge"></label>
+        <span asp-validation-for="StdAge" style="color:red"></span>
+
+    </div>
+    <div class="form-floating mb-3">
+        <input type="email" asp-for="StdEmail" class="form-control" />
+        <label for="email" asp-for="StdEmail"></label>
+        <span asp-validation-for="StdEmail" style="color:red"></span>
+
+    </div>
+    <button type="submit" class="btn btn-dark">Edit</button>
+</form>

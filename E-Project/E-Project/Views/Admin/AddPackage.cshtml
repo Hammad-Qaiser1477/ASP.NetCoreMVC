@@ -1,0 +1,67 @@
+﻿@model airlinepackage_view
+
+@{
+    ViewData["Title"] = "AddPackage";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h1>AddPackage</h1>
+
+<h4>AirlinePackages</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="AirlineDestination" class="control-label"></label>
+                <input asp-for="AirlineDestination" class="form-control" />
+                <span asp-validation-for="AirlineDestination" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AirlineTime" class="control-label"></label>
+                <input asp-for="AirlineTime" class="form-control" />
+                <span asp-validation-for="AirlineTime" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AirlineDate" class="control-label"></label>
+                <input asp-for="AirlineDate" class="form-control" type="date"/>
+                <span asp-validation-for="AirlineDate" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+
+                <label asp-for="AirlineId" class="control-label">Airline Name</label>
+                <select asp-for="AirlineId" class="form-control">
+
+                        <option></option>
+                    @foreach (var airlines in ViewBag.airlineData)
+                    {
+                        <option value="@airlines.airline_id">@airlines.airline_name</option>
+                    }
+
+                </select>
+
+                
+                <span asp-validation-for="AirlineId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AirlinePrice" class="control-label"></label>
+                <input asp-for="AirlinePrice" class="form-control" />
+                <span asp-validation-for="AirlinePrice" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="AirlineImage" class="control-label"></label>
+                <input asp-for="AirlineImage" class="form-control" type="file" />
+                <span asp-validation-for="AirlineImage" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+

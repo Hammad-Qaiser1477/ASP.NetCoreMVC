@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34202.233
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Class5_FormValidation", "Class5_FormValidation.csproj", "{1370AB63-8240-4587-9CB8-FB4812DB5C57}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1370AB63-8240-4587-9CB8-FB4812DB5C57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1370AB63-8240-4587-9CB8-FB4812DB5C57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1370AB63-8240-4587-9CB8-FB4812DB5C57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1370AB63-8240-4587-9CB8-FB4812DB5C57}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7231244C-163B-45EA-A21F-57692D1C83C3}
+	EndGlobalSection
+EndGlobal

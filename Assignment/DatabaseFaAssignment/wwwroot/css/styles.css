@@ -1,0 +1,130 @@
+﻿/* Wrapper for Center Alignment */
+.page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(to right, #00c6ff, #0072ff); /* New cool gradient background */
+}
+
+/* Form Container */
+.form-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Softer white background */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+/* Title Animation */
+.animated-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #4b4b4b; /* Darker color for the title */
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Inputs and Labels */
+.form-control {
+    background: rgba(255, 255, 255, 0.8); /* Lighter input background */
+    border: none;
+    border-bottom: 2px solid #0072ff; /* Blue border */
+    color: #333;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    padding: 10px;
+    transition: all 0.3s ease;
+}
+
+    .form-control:focus {
+        border-color: #00c6ff; /* Lighter blue focus border */
+        outline: none;
+        box-shadow: 0 0 8px rgba(0, 198, 255, 0.8);
+    }
+
+/* Validation Text */
+.validation-text {
+    color: #ff4f4f;
+    font-size: 0.85rem;
+    margin-top: 5px;
+}
+
+/* Button Styling */
+.btn-primary {
+    background: #6a11cb; /* Deep purple button */
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: #fff;
+}
+
+    .btn-primary:hover {
+        background: #2575fc; /* Lighter purple hover color */
+        transform: scale(1.05);
+    }
+    /* Custom Alert Styling */
+.alert {
+    border-radius: 10px;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+.alert-dismissible {
+    position: relative;
+}
+
+.alert-success {
+    background-color: #28a745; /* Green for success */
+    color: white;
+}
+
+.alert-info {
+    background-color: #17a2b8; /* Light blue for info */
+    color: white;
+}
+
+.alert-warning {
+    background-color: #ffc107; /* Yellow for warning */
+    color: black;
+}
+
+.alert-danger {
+    background-color: #dc3545; /* Red for error */
+    color: white;
+}
+
+.alert.show {
+    transform: scale(1.05);
+}
+
+.alert .btn-close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+}
+
+
+/* Form Animation */
+.animated-form {
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Fade-In Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

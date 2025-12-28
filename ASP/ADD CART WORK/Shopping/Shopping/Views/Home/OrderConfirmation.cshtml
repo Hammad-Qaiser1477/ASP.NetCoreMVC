@@ -1,0 +1,31 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<section class="page-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="content">
+                    <h1 class="page-name">Order Confirmation</h1>
+                    <ol class="breadcrumb">
+                        <li><a asp-action="Index" asp-controller="Home">Home</a></li>
+                        <li class="active">Order Confirmation</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="page-wrapper">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <h2>Thank You for Your Order!</h2>
+                <p>Your order has been successfully placed and is being processed.</p>
+                <a href="@Url.Action("Shop", "Home")" class="btn btn-main">Continue Shopping</a>
+            </div>
+        </div>
+    </div>
+</div>

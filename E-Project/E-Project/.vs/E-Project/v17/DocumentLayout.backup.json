@@ -1,0 +1,522 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\home\\flight.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\home\\flight.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\home\\airlinepackage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\home\\airlinepackage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\models\\ecommcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:models\\ecommcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:models\\flight.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Migrations\\20250327220405_changes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20250327220405_changes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\shared\\_layoutweb.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\shared\\_layoutweb.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\bookingdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\bookingdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\models\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:models\\airline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\viewflights.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\viewflights.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\viewairline.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\viewairline.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\addpackage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\addpackage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\addflights.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\addflights.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\viewpackages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\viewpackages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\models\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:models\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\shared\\_layoutadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|c:\\users\\administrator\\downloads\\asp project\\e-project\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AAE56E4D-7BCC-4E9F-84F3-1A8F0ECF4AFB}|E-Project.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\eproject.net\\E-Project\\Migrations\\20250311175234_tbl_admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\eproject.net\\E-Project\\Views\\Home\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAAACUBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T17:46:13.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T20:52:23.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Flight.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Home\\Flight.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Flight.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Home\\Flight.cshtml*",
+              "RelativeToolTip": "Views\\Home\\Flight.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T20:57:47.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AirlinePackage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Home\\AirlinePackage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\AirlinePackage.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Home\\AirlinePackage.cshtml",
+              "RelativeToolTip": "Views\\Home\\AirlinePackage.cshtml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAEQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T21:34:53.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Flight.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\Flight.cs",
+              "RelativeDocumentMoniker": "Models\\Flight.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\Flight.cs",
+              "RelativeToolTip": "Models\\Flight.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T21:03:35.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EcommContext.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\EcommContext.cs",
+              "RelativeDocumentMoniker": "Models\\EcommContext.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\EcommContext.cs",
+              "RelativeToolTip": "Models\\EcommContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T10:21:00.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LayoutWeb.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\_LayoutWeb.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutWeb.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\_LayoutWeb.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutWeb.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAACwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T21:01:01.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20250327220405_changes.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Migrations\\20250327220405_changes.cs",
+              "RelativeDocumentMoniker": "Migrations\\20250327220405_changes.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Migrations\\20250327220405_changes.cs",
+              "RelativeToolTip": "Migrations\\20250327220405_changes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T22:04:06.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-03-06T17:08:06.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Payment.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Payment.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Payment.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Payment.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T20:59:18.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingDetail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\BookingDetail.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\BookingDetail.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\BookingDetail.cshtml",
+              "RelativeToolTip": "Views\\Admin\\BookingDetail.cshtml",
+              "ViewState": "AgIAABwAAADA/v/zJBoVwCwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T20:58:40.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewAirline.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\ViewAirline.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ViewAirline.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\ViewAirline.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ViewAirline.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T21:19:26.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewFlights.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\ViewFlights.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ViewFlights.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\ViewFlights.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ViewFlights.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAEEAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T20:53:31.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "airline.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\airline.cs",
+              "RelativeDocumentMoniker": "Models\\airline.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\airline.cs",
+              "RelativeToolTip": "Models\\airline.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T21:19:47.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddPackage.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\AddPackage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AddPackage.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\AddPackage.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AddPackage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T21:16:12.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ViewPackages.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\ViewPackages.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ViewPackages.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\ViewPackages.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ViewPackages.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T20:58:31.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddFlights.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\AddFlights.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AddFlights.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\AddFlights.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AddFlights.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-27T20:52:19.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\Booking.cs",
+              "RelativeToolTip": "Models\\Booking.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-27T20:59:44.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\AdminViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\AdminViewModel.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\AdminViewModel.cs",
+              "RelativeToolTip": "Models\\AdminViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T18:02:24.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Profile.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-13T10:30:42.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_LayoutAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_LayoutAdmin.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\_LayoutAdmin.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_LayoutAdmin.cshtml",
+              "ViewState": "AgIAAI0BAAAAAAAAAAAiwKcBAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-06T16:51:07.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T11:59:39.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-11T19:01:48.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-11T17:46:45.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T17:09:24.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Models\\Admin.cs",
+              "RelativeToolTip": "Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-06T17:13:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-11T19:15:03.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250311175234_tbl_admin.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\eproject.net\\E-Project\\Migrations\\20250311175234_tbl_admin.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\DELL\\Desktop\\eproject.net\\E-Project\\Migrations\\20250311175234_tbl_admin.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\eproject.net\\E-Project\\Migrations\\20250311175234_tbl_admin.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\DELL\\Desktop\\eproject.net\\E-Project\\Migrations\\20250311175234_tbl_admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-11T17:52:36.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\eproject.net\\E-Project\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\DELL\\Desktop\\eproject.net\\E-Project\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\eproject.net\\E-Project\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\DELL\\Desktop\\eproject.net\\E-Project\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T12:08:00.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T12:07:20.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwCQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-03-04T12:11:27.509Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

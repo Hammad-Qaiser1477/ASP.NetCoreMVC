@@ -1,0 +1,35 @@
+﻿@{
+    var id = 101;
+    var name = "Hammad";
+    var cnic = true;
+    var height = 5.4f;
+    var age = 36;
+}
+<div class="text-center">
+    <h1 class="text-center">DateTime.Now</h1>
+    <h1 class="text-center">@DateTime.Now</h1>
+    <p>User id is @id</p>
+    <p>User name is @name</p>
+    <p>User cnic is @cnic</p>
+    <p>User height is @height</p>
+
+
+@{
+    if
+    ( age >= 18 && age <= 30)
+    {
+        <p>You Are Elder</p>
+    }
+
+    else if
+    (age <= 17 && age >= 10)
+    {
+        <p>You are Child</p>
+    }
+    else
+    {
+        <p>You are Old</p>
+    }
+
+}
+</div>

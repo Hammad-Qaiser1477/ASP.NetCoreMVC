@@ -1,0 +1,33 @@
+﻿
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1>Student Data</h1>
+
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Age</th>
+                        <th scope="col">Batch</th>
+                        <th scope="col">Gender</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in ViewBag.data)
+                    {                                        
+                        <tr>
+                            <th>@item.id</th>
+                            <td>@item.name</td>
+                            <td>@item.age</td>
+                            <td>@item.batch</td>
+                            <td>@item.gender</td>
+                         </tr>
+                    }
+                  
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

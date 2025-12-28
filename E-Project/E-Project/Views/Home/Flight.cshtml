@@ -1,0 +1,59 @@
+﻿@model List<Flight>
+
+@if (Model == null || !Model.Any())
+{
+    <p>No flights available at the moment.</p>
+}
+else
+{
+    <section class="flight-listing-page mb-60">
+        <div class="container-fluid">
+            <div class="row">
+                @foreach (var item in Model)
+                {
+                    <div class="col-md-2"></div>
+                    <div class="col-md-8">
+                        <div class="flight-block bg-white light-shadow p-24 br-10 mb-16">
+                            <div class="flight-area">
+                                <div class="airline-name">
+                                    <img src="/AssetsAdmin/images/@item.Flight_Image" alt="Flight Image">
+                                    <div>
+                                        <h5 class="lightest-black mb-8">@item.Flight_Name</h5>
+                                        <h6 class="dark-gray">Boeing 777-90</h6>
+                                    </div>
+                                </div>
+                                <div class="flight-detail">
+                                    <div class="flight-departure">
+                                        <h5 class="color-black">@item.Flight_To_Time</h5>
+                                        <h5 class="dark-gray text-end">@item.Flight_To_Dest</h5>
+                                    </div>
+                                    <div class="d-inline-flex align-items-center gap-8">
+                                        <span class="">To</span>
+                                        <div class="from-to text-center">
+                                            <h5 class="dark-gray">0h 50m</h5>
+                                            <img src="assets/media/icons/route-plan.png" alt="Route Plan">
+                                            <h6 class="color-black">1 Stop</h6>
+                                        </div>
+                                        <span class="">From</span>
+                                    </div>
+                                    <div class="flight-departure">
+                                        <h5 class="color-black">@item.Flight_From_Time</h5>
+                                        <h5 class="dark-gray">@item.Flight_From_Dest</h5>
+                                    </div>
+                                </div>
+                                <div class="flight-button">
+                                    <div class="amount">
+                                        <h5 class="color-black">@item.Flight_Price</h5>
+                                        <h6 class="dark-gray text-end">Price</h6>
+                                    </div>
+                                    <a asp-controller="Home" asp-action="Booking" class="cus-btn btn-sec">Book Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-2"></div>
+                }
+            </div>
+        </div>
+    </section>
+}

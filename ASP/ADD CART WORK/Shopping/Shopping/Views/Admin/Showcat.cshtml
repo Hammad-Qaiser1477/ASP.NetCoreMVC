@@ -1,0 +1,54 @@
+﻿@model IEnumerable<Category>
+
+@{
+    Layout = "_AdminLayout";
+}
+
+<div class="container-fluid">
+    <div class="row">
+
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <h4 class="card-title">Category List</h4>
+                    <div class="table-responsive">
+                        <table class="table table-bordered verticle-middle">
+                            <thead>
+                                <tr>
+                                    <th scope="col">ID</th>
+                                    <th scope="col">NAME</th>                                
+                                    <th scope="col">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {                                                                 
+                                <tr>
+                                    <td>@item.CatId</td>
+                                        <td>@item.CatName</td>
+                                 
+                                   
+                                    <td>
+                                       @* edit work*@
+                                      <span>
+                                        @*   <a href="#" data-toggle="tooltip" data-placement="top" title="Edit"><i class="fa fa-pencil color-muted m-r-5"></i> </a>
+                                       *@     
+                                           @* del work*@
+                                                <a asp-controller="Admin" asp-action="delcat" asp-route-id="@item.CatId" data-toggle="tooltip" data-placement="top" title="Close"><i class="fa fa-close color-danger"></i></a>
+                                            </span>
+                                    </td>
+                                </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+</div>
+
+

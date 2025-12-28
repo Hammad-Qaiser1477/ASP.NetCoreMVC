@@ -1,0 +1,134 @@
+﻿@{
+	Layout = "_Layout";
+}
+
+
+@{
+    var total = 0;
+}
+<section class="page-header">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="content">
+                    <h1 class="page-name">Cart</h1>
+                    <ol class="breadcrumb">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="active">cart</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<div class="page-wrapper">
+    <div class="cart shopping">
+        <div class="container">
+            <div class="row">
+
+
+
+                <div class="col-md-8">
+                    <div class="block">
+                        <div class="product-list">
+                            <form method="post">
+                                <table class="table">
+                                    <thead>
+                                        <tr>
+                                            
+                                            <th class="">Item Name</th>
+                                            <th class="">Item Price</th>
+                                            <th class="">Item Quantity</th>
+                                            <th class="">Total</th>
+                                            <th class="">Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+
+                            @foreach (var item in ViewBag.c)
+                            {
+                                 
+                                        <tr class="">
+
+                                                @foreach (var itempro in ViewBag.prodata)
+                                                {
+
+                                                    if (itempro.ProId == item.id)
+                                                    {
+                                                        var amount = @item.quantity * Convert.ToInt32(itempro.ProPrice);
+
+                                            <td class="">
+                                                <div class="product-info">
+                                                                <img width="80" src="/upl_images/@itempro.ProImg" alt="" />
+                                                                <a href="#!">@itempro.ProName</a>
+                                                </div>
+                                            </td>
+                                                        <td class="">$@itempro.ProPrice</td>
+                                                        <td class="">@item.quantity</td>
+                                                        <td class=""> @amount.ToString("#,##0.00")</td>
+
+                                                        total += Convert.ToInt32(amount);
+                                            <td class="">
+                                                            <a class="product-remove" asp-action="RemoveFromCart" asp-controller="Home" asp-route-productId="@itempro.ProId">Remove</a>
+                                            </td>
+                                            }
+                                            }
+                                        </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                                @if (total == 0)
+                                {
+                                    <h1 class="text-danger text-center">Your Cart is Empty</h1>
+                                }
+                                <a asp-controller="Home" asp-action="Shop" class="btn btn-main">Continue Shopping</a>
+                              @*  <a href="checkout.html" class="btn btn-main pull-right">Checkout</a>*@
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="col-md-4">
+                    <div class="product-checkout-details">
+                        <div class="block">
+                            <h4 class="widget-title">Order Summary</h4>
+                            @{
+                                var saltax = (total * 5) / 100;
+                                ViewBag.tax = saltax;
+                                var grandtotal = saltax + total;
+                                ViewBag.gt = grandtotal;
+
+                            }
+                            <ul class="summary-prices">
+                                <li>
+                                    <span>Total:</span>
+                                    <span class="price">$@total</span>
+                                </li>
+                                  <li>
+                                    <span>Tax:</span>
+                                    <span class="price">$@saltax</span>
+                                </li>
+                               
+                                <li>
+                                    <span>Shipping:</span>
+                                    <span>Free</span>
+                                </li>
+                            </ul>
+                            <div class="summary-total">
+                                <span>Subtotal(Including tax):</span>
+                                <span>$@grandtotal</span>
+                            </div>
+                            <a asp-controller="Home" asp-action="Checkout" class="btn btn-main pull-right">Checkout</a>
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

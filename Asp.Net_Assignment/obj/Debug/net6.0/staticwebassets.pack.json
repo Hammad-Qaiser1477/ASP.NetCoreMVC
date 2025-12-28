@@ -1,0 +1,909 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\Asp.Net_Assignment.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Asp.Net_Assignment.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\css\\mCSB_buttons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\mCSB_buttons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\css\\owl.video.play.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\owl.video.play.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\css\\style.css",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\css\\vendors.css",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\vendors.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dashicons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dashicons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dashicons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dashicons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dashicons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dashiconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashiconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dripicons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dripicons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dripicons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dripicons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\dripiconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripiconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\feather.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\feather.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\feather.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\feather.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\featherd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\featherd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\font-awesome.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\font-awesome.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\font-awesome.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\font-awesome.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\font-awesome.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\font-awesomed41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesomed41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\ionicons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\ionicons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\ionicons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\ionicons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\ionicons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\ioniconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ioniconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\linea-weather.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\linea-weather.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\linea-weather.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\linea-weather.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\linea-weatherd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weatherd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\material-icons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\material-icons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\material-icons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\material-icons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\material-icons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\material-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\summernotec360.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\summernotec360.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\summernotec360.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\summernotec360.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\summernotec360.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\summernotec360.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\themify-icons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\themify-icons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\themify-icons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\themify-icons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\fonts\\themify-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\01.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\02.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\03.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\04.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\05.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\06.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\07.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\08.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\09.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\avtar\\10.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\bg\\coming-soon-bg.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\bg\\coming-soon-bg.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\bg\\login.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\bg\\login.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\browser-logo\\bootstrap.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\bootstrap.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\browser-logo\\envato.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\envato.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\browser-logo\\google.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\google.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\browser-logo\\invision.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\invision.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\browser-logo\\slack.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\slack.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\csv.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\csv.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\export\\csv.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\export\\csv.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\export\\txt.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\export\\txt.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\export\\xlsx.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\export\\xlsx.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\favicon.ico",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\ai.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\ai.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\css.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\css.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\dbf.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\dbf.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\doc.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\doc.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\dwg.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\dwg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\exe.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\exe.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\html.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\html.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\jpg.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\jpg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\pdf.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\pdf.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\png.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\png.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\psd.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\psd.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\rtf.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\rtf.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\svg.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\svg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\xls.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\xls.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\xml.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\xml.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\file-icon\\zip.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\zip.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\au.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\au.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\bd.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\bd.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\ca.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\ca.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\cn.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\cn.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\es.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\es.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\gb.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\gb.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\in.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\in.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\lk.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\lk.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\flags\\nz.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\nz.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\loader\\loader.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\loader\\loader.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\logo-icon.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\logo-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\logo-light.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\logo-light.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\logo.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\marker\\blue.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\marker\\blue.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\marker\\purple.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\marker\\purple.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\marker\\red.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\marker\\red.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\product.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\product.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\real-estate\\01.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\real-estate\\02.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\real-estate\\03.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\real-estate\\04.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\real-estate\\05.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\real-estate\\06.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\slider\\slide-1.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\slider\\slide-2.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\slider\\slide-3.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\slider\\slide-4.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\txt.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\txt.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\01.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\010.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\010.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\02.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\03.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\04.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\05.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\06.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\07.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\08.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\09.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\widget\\10.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\xls.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\xls.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\img\\xlsx.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\xlsx.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\js\\app.js",
+      "PackagePath": "staticwebassets\\assetsadmin\\js\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\assetsadmin\\js\\vendors.js",
+      "PackagePath": "staticwebassets\\assetsadmin\\js\\vendors.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\102e493d-e396-4621-8528-56b8f84eeb8c_DSC_3147.JPG",
+      "PackagePath": "staticwebassets\\images\\102e493d-e396-4621-8528-56b8f84eeb8c_DSC_3147.JPG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\1bb9d7c3-d260-4f46-acf9-73ff4cce92e1_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\1bb9d7c3-d260-4f46-acf9-73ff4cce92e1_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\2240cd06-f2af-416a-99aa-111eb74ae7c6_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\2240cd06-f2af-416a-99aa-111eb74ae7c6_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\26b9a276-e71e-4689-81cf-24bf71e28d9e_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\26b9a276-e71e-4689-81cf-24bf71e28d9e_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\2e197818-6fec-452f-b6c0-c393b888a6a3_banner.PNG",
+      "PackagePath": "staticwebassets\\images\\2e197818-6fec-452f-b6c0-c393b888a6a3_banner.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\3e0967cd-9995-444f-8d43-cf151736fb71_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\3e0967cd-9995-444f-8d43-cf151736fb71_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\42a619ec-9543-421c-abef-4f136fb28288_Cove-port-coast-Black-Sea-Turkey-Amasra.webp",
+      "PackagePath": "staticwebassets\\images\\42a619ec-9543-421c-abef-4f136fb28288_Cove-port-coast-Black-Sea-Turkey-Amasra.webp"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\4dee04fe-c12b-4b29-a998-92465ad83962_15977621_191331314673669_1169355803560552308_n.jpg",
+      "PackagePath": "staticwebassets\\images\\4dee04fe-c12b-4b29-a998-92465ad83962_15977621_191331314673669_1169355803560552308_n.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\5f522c4f-6d92-4759-badd-81999d049237_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\images\\5f522c4f-6d92-4759-badd-81999d049237_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\6087795f-3867-4fe7-a68f-47985da8c761_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\images\\6087795f-3867-4fe7-a68f-47985da8c761_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\7f719f0e-d58f-4a74-9966-272f4879137d_images.jfif",
+      "PackagePath": "staticwebassets\\images\\7f719f0e-d58f-4a74-9966-272f4879137d_images.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\a03b5e8f-d9e8-4d3f-91dc-881da2dcd060_Cove-port-coast-Black-Sea-Turkey-Amasra.webp",
+      "PackagePath": "staticwebassets\\images\\a03b5e8f-d9e8-4d3f-91dc-881da2dcd060_Cove-port-coast-Black-Sea-Turkey-Amasra.webp"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\b0f7026b-e965-4d14-8089-1cfaf80adf34__MG_2693.JPG",
+      "PackagePath": "staticwebassets\\images\\b0f7026b-e965-4d14-8089-1cfaf80adf34__MG_2693.JPG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\b1f80f4e-094d-4971-b2ce-d20042f8a090_Screenshot (7).png",
+      "PackagePath": "staticwebassets\\images\\b1f80f4e-094d-4971-b2ce-d20042f8a090_Screenshot (7).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\b6285cb6-8c8c-4fa3-9c4f-703e17bf340e_DSC_3108.JPG",
+      "PackagePath": "staticwebassets\\images\\b6285cb6-8c8c-4fa3-9c4f-703e17bf340e_DSC_3108.JPG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\b662f79f-e5e7-4b8c-bf35-837425135383_Cove-port-coast-Black-Sea-Turkey-Amasra.webp",
+      "PackagePath": "staticwebassets\\images\\b662f79f-e5e7-4b8c-bf35-837425135383_Cove-port-coast-Black-Sea-Turkey-Amasra.webp"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\bbc66121-5906-45c2-baaa-69ae2a089850_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\bbc66121-5906-45c2-baaa-69ae2a089850_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\be50f693-9a5d-424c-b00f-e466a07a9efd_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\be50f693-9a5d-424c-b00f-e466a07a9efd_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\bf4b8c1a-3f92-402e-aaaf-6afdccbab565_Screenshot (3).png",
+      "PackagePath": "staticwebassets\\images\\bf4b8c1a-3f92-402e-aaaf-6afdccbab565_Screenshot (3).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\c46244e8-8376-4159-871a-69737bf198c2_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\c46244e8-8376-4159-871a-69737bf198c2_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\d684d4c8-891d-42c1-bbcf-69d0a8cb2bb8_download.jfif",
+      "PackagePath": "staticwebassets\\images\\d684d4c8-891d-42c1-bbcf-69d0a8cb2bb8_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\e2087fe9-00b4-43b6-a493-e4ba748566c8_Capture.PNG",
+      "PackagePath": "staticwebassets\\images\\e2087fe9-00b4-43b6-a493-e4ba748566c8_Capture.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\images\\fb0bec47-11a3-4c91-ac53-96842c5ef0f3_Screenshot (4).png",
+      "PackagePath": "staticwebassets\\images\\fb0bec47-11a3-4c91-ac53-96842c5ef0f3_Screenshot (4).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Desktop\\Asp.Net_Assignment\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.Asp.Net_Assignment.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.Asp.Net_Assignment.props",
+      "PackagePath": "build\\Asp.Net_Assignment.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.Asp.Net_Assignment.props",
+      "PackagePath": "buildMultiTargeting\\Asp.Net_Assignment.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.Asp.Net_Assignment.props",
+      "PackagePath": "buildTransitive\\Asp.Net_Assignment.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

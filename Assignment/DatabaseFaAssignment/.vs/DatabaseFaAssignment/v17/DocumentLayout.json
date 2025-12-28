@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\wwwroot\\css\\delete.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:wwwroot\\css\\delete.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\views\\home\\deleteemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:views\\home\\deleteemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\views\\home\\viewemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:views\\home\\viewemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\views\\home\\editemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:views\\home\\editemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\views\\home\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:views\\home\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|c:\\users\\administrator\\desktop\\newworkasp\\databasefaassignment\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0074F096-B916-4818-B60B-83D853F5F1EF}|DatabaseFaAssignment.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "delete.css",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\wwwroot\\css\\delete.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\delete.css",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\wwwroot\\css\\delete.css",
+              "RelativeToolTip": "wwwroot\\css\\delete.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-22T04:33:59.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "styles.css",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\wwwroot\\css\\styles.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\styles.css",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\wwwroot\\css\\styles.css",
+              "RelativeToolTip": "wwwroot\\css\\styles.css",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-01-22T03:52:46.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\EditEmployee.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\EditEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\EditEmployee.cshtml",
+              "RelativeToolTip": "Views\\Home\\EditEmployee.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T03:34:29.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DeleteEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\DeleteEmployee.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\DeleteEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\DeleteEmployee.cshtml",
+              "RelativeToolTip": "Views\\Home\\DeleteEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T03:32:57.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ViewEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\ViewEmployee.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\ViewEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\ViewEmployee.cshtml",
+              "RelativeToolTip": "Views\\Home\\ViewEmployee.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T03:32:02.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T03:25:54.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddEmployee.cshtml",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\AddEmployee.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\AddEmployee.cshtml",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Views\\Home\\AddEmployee.cshtml",
+              "RelativeToolTip": "Views\\Home\\AddEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-01-22T03:45:37.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\newworkASP\\DatabaseFaAssignment\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T03:59:39.325Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

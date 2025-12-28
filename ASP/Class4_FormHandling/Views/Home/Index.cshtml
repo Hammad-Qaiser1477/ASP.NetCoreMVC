@@ -1,0 +1,47 @@
+﻿@model Class4_FormHandling.Models.Employee
+
+<div class="container">
+    <div class="row">
+
+         <div class="col-md-6">
+            <h1 class="display-4">Employee Form</h1>
+            <form method="post" asp-controller="Home" asp-action="Index">
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Name</label>
+                    <input type="text" class="form-control" asp-for="name">           
+                </div>
+               <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Designation</label>
+                    <input type="text" class="form-control" asp-for="designation">           
+                </div>
+               <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Age</label>
+                    <input type="text" class="form-control" asp-for="age">           
+                </div>
+               <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">City</label>
+                    <select class="form-control" asp-for="city" asp-items="Html.GetEnumSelectList<city>()">
+                        <option value="0">Choose City</option>
+                       
+                    </select>
+                        
+                </div>
+             
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+      
+        <div class="col-md-6">
+            <h1>Employee Data</h1>
+
+            <p>Employee Name is @ViewBag.name</p>
+            <p>Employee Age is @ViewBag.age</p>
+            <p>Employee Designation is @ViewBag.designation</p>
+            <p>Employee City is @ViewBag.city</p>
+
+        </div>
+
+    </div>
+
+   
+</div>

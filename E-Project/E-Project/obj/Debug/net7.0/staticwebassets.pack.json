@@ -1,0 +1,1801 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\obj\\Debug\\net7.0\\scopedcss\\projectbundle\\E-Project.bundle.scp.css",
+      "PackagePath": "staticwebassets\\E-Project.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\css\\mCSB_buttons.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\css\\mCSB_buttons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\css\\owl.video.play.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\css\\owl.video.play.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\css\\style.css",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\css\\vendors.css",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\css\\vendors.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\cryptocurrency-icons.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\cryptocurrency-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\cryptocurrency-icons.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\cryptocurrency-icons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\cryptocurrency-icons.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\cryptocurrency-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\cryptocurrency-icons.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\cryptocurrency-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\cryptocurrency-icons.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\cryptocurrency-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\cryptocurrency-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\cryptocurrency-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dashicons.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dashicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dashicons.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dashicons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dashicons.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dashicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dashicons.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dashicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dashicons.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dashicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dashiconsd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dashiconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dripicons.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dripicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dripicons.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dripicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dripicons.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dripicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dripicons.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dripicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\dripiconsd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\dripiconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\feather.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\feather.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\feather.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\feather.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\feather.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\feather.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\feather.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\feather.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\featherd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\featherd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\font-awesome.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\font-awesome.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\font-awesome.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\font-awesome.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\font-awesome.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\font-awesome.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\font-awesome.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\font-awesome.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\font-awesome.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\font-awesome.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\font-awesomed41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\font-awesomed41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\ionicons.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\ionicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\ionicons.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\ionicons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\ionicons.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\ionicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\ionicons.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\ionicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\ionicons.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\ionicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\ioniconsd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\ioniconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\linea-weather.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\linea-weather.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\linea-weather.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\linea-weather.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\linea-weather.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\linea-weather.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\linea-weather.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\linea-weather.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\linea-weatherd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\linea-weatherd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\material-icons.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\material-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\material-icons.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\material-icons.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\material-icons.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\material-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\material-icons.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\material-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\material-icons.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\material-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\material-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\material-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\summernotec360.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\summernotec360.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\summernotec360.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\summernotec360.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\summernotec360.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\summernotec360.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\themify-icons.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\themify-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\themify-icons.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\themify-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\themify-icons.ttf",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\themify-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\themify-icons.woff",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\themify-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\fonts\\themify-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\fonts\\themify-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\140946ab-7a59-484b-a89b-309e4b5a056d_images.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\140946ab-7a59-484b-a89b-309e4b5a056d_images.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\43d4ceae-ee8d-4527-b378-82f3d522abdc_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\43d4ceae-ee8d-4527-b378-82f3d522abdc_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\4a1e0b7a-f227-4c1b-9c42-af1a2b04d9a0_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\4a1e0b7a-f227-4c1b-9c42-af1a2b04d9a0_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\54d789bc-ef51-46b3-a431-0bbf4de46c66_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\54d789bc-ef51-46b3-a431-0bbf4de46c66_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\5bb5fbb6-1691-40ba-8e46-46b41df6de38_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\5bb5fbb6-1691-40ba-8e46-46b41df6de38_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\625d7479-ca7d-4a07-bfec-776fe217e398_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\625d7479-ca7d-4a07-bfec-776fe217e398_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\6b424bc3-c2f4-46d6-9576-caf29008a476_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\6b424bc3-c2f4-46d6-9576-caf29008a476_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\94486d7f-d766-486e-bdfc-f392c3c0d3ad_images.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\94486d7f-d766-486e-bdfc-f392c3c0d3ad_images.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\a4b00add-7311-4fea-ad8f-a47259269826_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\a4b00add-7311-4fea-ad8f-a47259269826_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\a69c0510-ef21-4cda-bb04-db47264cf4fd_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\a69c0510-ef21-4cda-bb04-db47264cf4fd_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\b094b0e5-824f-4034-b5df-2216a1c3f148_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\b094b0e5-824f-4034-b5df-2216a1c3f148_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\cc871836-62b9-483a-846e-9806102f199e_new.PNG",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\cc871836-62b9-483a-846e-9806102f199e_new.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\d91b20f8-274b-4e6c-ae6e-b3d50707af62_download (1).jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\d91b20f8-274b-4e6c-ae6e-b3d50707af62_download (1).jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\e581c905-fad0-468e-b45e-7e903c0888e7_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\e581c905-fad0-468e-b45e-7e903c0888e7_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\e770e99e-4ed8-43a6-82b0-24eaaa3b11ff_download.jfif",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\e770e99e-4ed8-43a6-82b0-24eaaa3b11ff_download.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\images\\f691dcc6-4303-4053-9a32-168b2e41a819_Screenshot (3).png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\images\\f691dcc6-4303-4053-9a32-168b2e41a819_Screenshot (3).png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\01.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\02.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\03.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\04.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\05.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\06.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\07.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\08.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\09.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\avtar\\10.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\avtar\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\bg\\coming-soon-bg.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\bg\\coming-soon-bg.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\bg\\login.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\bg\\login.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\browser-logo\\bootstrap.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\browser-logo\\bootstrap.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\browser-logo\\envato.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\browser-logo\\envato.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\browser-logo\\google.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\browser-logo\\google.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\browser-logo\\invision.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\browser-logo\\invision.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\browser-logo\\slack.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\browser-logo\\slack.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\csv.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\csv.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\export\\csv.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\export\\csv.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\export\\txt.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\export\\txt.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\export\\xlsx.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\export\\xlsx.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\favicon.ico",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\ai.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\ai.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\css.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\css.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\dbf.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\dbf.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\doc.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\doc.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\dwg.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\dwg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\exe.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\exe.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\html.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\html.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\jpg.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\jpg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\pdf.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\pdf.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\png.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\png.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\psd.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\psd.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\rtf.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\rtf.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\svg.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\svg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\xls.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\xls.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\xml.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\xml.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\file-icon\\zip.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\file-icon\\zip.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\au.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\au.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\bd.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\bd.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\ca.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\ca.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\cn.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\cn.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\es.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\es.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\gb.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\gb.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\in.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\in.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\lk.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\lk.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\flags\\nz.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\flags\\nz.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\loader\\loader.svg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\loader\\loader.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\logo-icon.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\logo-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\logo-light.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\logo-light.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\logo.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\marker\\blue.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\marker\\blue.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\marker\\purple.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\marker\\purple.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\marker\\red.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\marker\\red.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\plane.png",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\plane.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\product.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\product.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\real-estate\\01.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\real-estate\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\real-estate\\02.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\real-estate\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\real-estate\\03.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\real-estate\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\real-estate\\04.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\real-estate\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\real-estate\\05.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\real-estate\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\real-estate\\06.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\real-estate\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\slider\\slide-1.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\slider\\slide-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\slider\\slide-2.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\slider\\slide-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\slider\\slide-3.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\slider\\slide-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\slider\\slide-4.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\slider\\slide-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\txt.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\txt.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\01.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\010.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\010.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\02.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\03.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\04.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\05.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\06.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\07.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\08.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\09.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\widget\\10.jpg",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\widget\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\xls.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\xls.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\img\\xlsx.html",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\img\\xlsx.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\js\\app.js",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\js\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\AssetsAdmin\\js\\vendors.js",
+      "PackagePath": "staticwebassets\\AssetsAdmin\\js\\vendors.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\app.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\ajax-loader.gif",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\ajax-loader.gif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-brands-400.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-brands-400.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-brands-400.svg",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-brands-400.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-brands-400.ttf",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-brands-400.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-brands-400.woff",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-brands-400.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-brands-400.woff2",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-brands-400.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-brands-400d41d.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-brands-400d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-duotone-900.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-duotone-900.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-duotone-900.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-duotone-900.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-duotone-900.ttf",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-duotone-900.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-duotone-900.woff",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-duotone-900.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-duotone-900.woff2",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-duotone-900.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-duotone-900d41d.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-duotone-900d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-light-300.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-light-300.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-light-300.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-light-300.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-light-300.ttf",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-light-300.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-light-300.woff",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-light-300.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-light-300.woff2",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-light-300.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-light-300d41d.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-light-300d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-regular-400.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-regular-400.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-regular-400.svg",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-regular-400.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-regular-400.ttf",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-regular-400.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-regular-400.woff",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-regular-400.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-regular-400.woff2",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-regular-400.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-regular-400d41d.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-regular-400d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-solid-900.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-solid-900.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-solid-900.svg",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-solid-900.svg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-solid-900.ttf",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-solid-900.ttf"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-solid-900.woff",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-solid-900.woff"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-solid-900.woff2",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-solid-900.woff2"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\fa-solid-900d41d.eot",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\fa-solid-900d41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44-2.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44-2.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44-3.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44-3.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44-4.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44-4.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\icomoon\\fonts\\icomoon1a44.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\fonts\\icomoon\\style.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\fonts\\icomoon\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\aksVideoPlayer.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\aksVideoPlayer.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\calendar\\classic.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\calendar\\classic.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\calendar\\classic.date.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\calendar\\classic.date.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\datetime.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\datetime.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\font-awesome.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\font-awesome.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\images\\ui-icons_444444_256x240.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\images\\ui-icons_444444_256x240.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\images\\ui-icons_555555_256x240.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\images\\ui-icons_555555_256x240.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\images\\ui-icons_777620_256x240.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\images\\ui-icons_777620_256x240.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\images\\ui-icons_777777_256x240.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\images\\ui-icons_777777_256x240.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\images\\ui-icons_cc0000_256x240.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\images\\ui-icons_cc0000_256x240.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\images\\ui-icons_ffffff_256x240.html",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\images\\ui-icons_ffffff_256x240.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\ionrangeslider.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\ionrangeslider.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\jquery.timepicker.min.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\jquery.timepicker.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\sal.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\sal.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\slick-theme.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\slick-theme.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\slick.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\slick.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\ui-autocomplete.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\ui-autocomplete.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\css\\vendor\\wizard\\smart_wizard_all.min.css",
+      "PackagePath": "staticwebassets\\assetsweb\\css\\vendor\\wizard\\smart_wizard_all.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\images\\close.html",
+      "PackagePath": "staticwebassets\\assetsweb\\images\\close.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\app.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\date.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\date.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\aksVideoPlayer.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\aksVideoPlayer.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\autoComplete.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\autoComplete.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\calendar\\picker.date.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\calendar\\picker.date.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\calendar\\picker.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\calendar\\picker.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\calendar\\popper.min.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\calendar\\popper.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\ionrangeslider.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\ionrangeslider.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\jquery-3.6.3.min.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\jquery-3.6.3.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\jquery-appear.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\jquery-appear.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\jquery-validator.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\jquery-validator.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\jquery.smartWizard.min.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\jquery.smartWizard.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\jquery.timepicker.min.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\jquery.timepicker.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\sal.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\sal.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\slick.min.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\slick.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\tilt.jquery.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\tilt.jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\js\\vendor\\wizard.js",
+      "PackagePath": "staticwebassets\\assetsweb\\js\\vendor\\wizard.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\airline-ad.mp4",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\airline-ad.mp4"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\backgrounds\\inner-banner-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\backgrounds\\inner-banner-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\backgrounds\\title-banner.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\backgrounds\\title-banner.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\banner\\car.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\banner\\car.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\banner\\hotel.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\banner\\hotel.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\banner\\location.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\banner\\location.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\banner\\plane-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\banner\\plane-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\banner\\plane.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\banner\\plane.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\banner\\vacation.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\banner\\vacation.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\airline-ad.html",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\airline-ad.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-5.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-6.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-banner.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-banner.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-detail-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-detail-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-detail.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-detail.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-side-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-side-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-side-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-side-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\blog-side-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\blog-side-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\play-btn.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\play-btn.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\since-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\since-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\since-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\since-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\since-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\since-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\blog\\since-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\blog\\since-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-5.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-6.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\brand-logo-7.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\brand-logo-7.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-5.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-6.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-brand-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-brand-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\car\\car-mini.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\car\\car-mini.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\cities\\image-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\cities\\image-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\cities\\image-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\cities\\image-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\cities\\image-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\cities\\image-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\cities\\image-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\cities\\image-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\close.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\close.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\favicon.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\flight_icon\\icon-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\flight_icon\\icon-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\flight_icon\\icon-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\flight_icon\\icon-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-10.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-10.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-11.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-11.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-12.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-12.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-13.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-13.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-14.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-14.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-5.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-6.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-7.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-7.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-8.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-8.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-9.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-9.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-detail-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-detail-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-detail-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-detail-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\hotel-detail.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\hotel-detail.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\balcony.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\balcony.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\garden.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\garden.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\hotel.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\hotel.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-5.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-5.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-6.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-6.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-7.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-7.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\icon-8.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\icon-8.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\kitchen.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\kitchen.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\parking.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\parking.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\pets.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\pets.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\sea.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\sea.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\swim.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\swim.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\tick-lg.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\tick-lg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\tick.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\tick.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\washing-machine.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\washing-machine.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\hotel\\icons\\wifi.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\hotel\\icons\\wifi.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\benefit-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\benefit-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\benefit-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\benefit-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\benefit-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\benefit-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\booster-seat.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\booster-seat.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\calender-lg.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\calender-lg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\calender.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\calender.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\car.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\car.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\child-seat.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\child-seat.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\coach.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\coach.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\facebook-icon.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\facebook-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\facebook.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\facebook.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\food-bk.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\food-bk.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\google-icon.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\google-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\google.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\google.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\hotel-lg.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\hotel-lg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\hotel.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\hotel.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\instagram.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\instagram.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\linkedin.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\linkedin.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\location-bk.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\location-bk.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\location-blue.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\location-blue.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\location.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\location.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\mail.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\mail.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\qoutes.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\qoutes.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\route-plan.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\route-plan.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\support-lg.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\support-lg.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\telephone.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\telephone.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\ticket-bk.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\ticket-bk.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\twitter.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\twitter.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\user-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\user-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\user-bk.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\user-bk.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\icons\\user.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\icons\\user.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\achievement-image.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\achievement-image.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\dubai.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\dubai.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\flight-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\flight-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\flight-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\flight-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\flight-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\flight-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\flight-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\flight-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\italy.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\italy.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\login.jpg",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\login.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\map.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\map.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\images\\paris.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\images\\paris.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\logo.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\tour\\tour-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\tour\\tour-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\tour\\tour-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\tour\\tour-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\tour\\tour-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\tour\\tour-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\tour\\tour-4.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\tour\\tour-4.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\user\\user-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\user\\user-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\user\\user-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\user\\user-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\user\\user-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\user\\user-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\vector\\benefit-1.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\vector\\benefit-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\vector\\benefit-2.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\vector\\benefit-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\vector\\benefit-3.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\vector\\benefit-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\vector\\border-line.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\vector\\border-line.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\vector\\cloud-vector.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\vector\\cloud-vector.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\media\\vector\\vector-line.png",
+      "PackagePath": "staticwebassets\\assetsweb\\media\\vector\\vector-line.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\assetsweb\\sass\\helpers\\_search-popup.html",
+      "PackagePath": "staticwebassets\\assetsweb\\sass\\helpers\\_search-popup.html"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\0057bf4d-2d65-4c8a-97f1-18f1c2d29e14_aptech test.PNG",
+      "PackagePath": "staticwebassets\\images\\0057bf4d-2d65-4c8a-97f1-18f1c2d29e14_aptech test.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\58c4850c-f7db-46d4-80a6-d574403f65cb_chiron.jpg",
+      "PackagePath": "staticwebassets\\images\\58c4850c-f7db-46d4-80a6-d574403f65cb_chiron.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\7c162ac7-9f02-47ff-a794-af7c8cdc8e0c_aptech test.PNG",
+      "PackagePath": "staticwebassets\\images\\7c162ac7-9f02-47ff-a794-af7c8cdc8e0c_aptech test.PNG"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\0211e733-eb65-4286-a92a-6136e4f885da_prisma.jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\0211e733-eb65-4286-a92a-6136e4f885da_prisma.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\21fe3595-36e6-4ee0-80e9-41350094e4cd_prisma.jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\21fe3595-36e6-4ee0-80e9-41350094e4cd_prisma.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\7697ac47-0b28-4df4-ac5b-9de53be2266a_aptech test.png",
+      "PackagePath": "staticwebassets\\images\\admin\\7697ac47-0b28-4df4-ac5b-9de53be2266a_aptech test.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\9c4f1271-5c4a-4302-840c-1b8304e131f3_admin1.png",
+      "PackagePath": "staticwebassets\\images\\admin\\9c4f1271-5c4a-4302-840c-1b8304e131f3_admin1.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\a7014c26-05b7-4ba1-93b7-baad7e19034a_grocery.jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\a7014c26-05b7-4ba1-93b7-baad7e19034a_grocery.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\b72de530-2693-4cb7-adef-c54e3b69ef6a_download (1).jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\b72de530-2693-4cb7-adef-c54e3b69ef6a_download (1).jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\bf6fa194-0395-4437-8e2b-b5bbc1c24fb1_prisma.jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\bf6fa194-0395-4437-8e2b-b5bbc1c24fb1_prisma.jfif"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\images\\admin\\e76a0422-8f2e-46c9-8a73-10ef2f68333b_aptech test.png",
+      "PackagePath": "staticwebassets\\images\\admin\\e76a0422-8f2e-46c9-8a73-10ef2f68333b_aptech test.png"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Administrator\\Downloads\\asp project\\E-Project\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.E-Project.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.build.E-Project.props",
+      "PackagePath": "build\\E-Project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.E-Project.props",
+      "PackagePath": "buildMultiTargeting\\E-Project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildTransitive.E-Project.props",
+      "PackagePath": "buildTransitive\\E-Project.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

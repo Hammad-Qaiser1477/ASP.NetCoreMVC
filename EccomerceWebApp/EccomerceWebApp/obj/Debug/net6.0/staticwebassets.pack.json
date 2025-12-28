@@ -1,0 +1,869 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\obj\\Debug\\net6.0\\scopedcss\\projectbundle\\EccomerceWebApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\EccomerceWebApp.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\css\\mCSB_buttons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\mCSB_buttons.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\css\\owl.video.play.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\owl.video.play.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\css\\style.css",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\css\\vendors.css",
+      "PackagePath": "staticwebassets\\assetsadmin\\css\\vendors.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-icons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\cryptocurrency-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\cryptocurrency-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dashicons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dashicons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dashicons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dashicons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dashicons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dashiconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dashiconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dripicons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dripicons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dripicons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dripicons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\dripiconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\dripiconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\feather.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\feather.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\feather.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\feather.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\feather.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\featherd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\featherd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\font-awesome.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\font-awesome.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\font-awesome.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\font-awesome.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\font-awesome.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesome.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\font-awesomed41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\font-awesomed41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\ionicons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\ionicons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\ionicons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\ionicons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\ionicons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ionicons.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\ioniconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\ioniconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\linea-weather.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\linea-weather.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\linea-weather.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\linea-weather.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weather.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\linea-weatherd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\linea-weatherd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\material-icons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\material-icons.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\material-icons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\material-icons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\material-icons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\material-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\material-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\summernotec360.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\summernotec360.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\summernotec360.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\summernotec360.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\summernotec360.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\summernotec360.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\themify-icons.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\themify-icons.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\themify-icons.ttf",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.ttf"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\themify-icons.woff",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-icons.woff"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\fonts\\themify-iconsd41d.eot",
+      "PackagePath": "staticwebassets\\assetsadmin\\fonts\\themify-iconsd41d.eot"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\01.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\02.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\03.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\04.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\05.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\06.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\07.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\08.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\09.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\avtar\\10.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\avtar\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\bg\\coming-soon-bg.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\bg\\coming-soon-bg.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\bg\\login.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\bg\\login.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\browser-logo\\bootstrap.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\bootstrap.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\browser-logo\\envato.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\envato.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\browser-logo\\google.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\google.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\browser-logo\\invision.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\invision.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\browser-logo\\slack.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\browser-logo\\slack.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\csv.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\csv.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\export\\csv.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\export\\csv.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\export\\txt.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\export\\txt.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\export\\xlsx.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\export\\xlsx.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\favicon.ico",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\ai.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\ai.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\css.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\css.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\dbf.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\dbf.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\doc.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\doc.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\dwg.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\dwg.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\exe.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\exe.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\html.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\html.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\jpg.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\jpg.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\pdf.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\pdf.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\png.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\png.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\psd.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\psd.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\rtf.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\rtf.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\svg.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\svg.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\xls.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\xls.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\xml.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\xml.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\file-icon\\zip.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\file-icon\\zip.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\au.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\au.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\bd.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\bd.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\ca.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\ca.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\cn.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\cn.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\es.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\es.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\gb.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\gb.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\in.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\in.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\lk.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\lk.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\flags\\nz.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\flags\\nz.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\loader\\loader.svg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\loader\\loader.svg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\logo-icon.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\logo-icon.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\logo-light.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\logo-light.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\logo.png",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\marker\\blue.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\marker\\blue.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\marker\\purple.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\marker\\purple.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\marker\\red.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\marker\\red.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\product.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\product.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\real-estate\\01.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\real-estate\\02.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\real-estate\\03.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\real-estate\\04.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\real-estate\\05.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\real-estate\\06.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\real-estate\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\slider\\slide-1.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\slider\\slide-2.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\slider\\slide-3.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\slider\\slide-4.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\slider\\slide-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\txt.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\txt.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\01.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\01.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\010.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\010.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\02.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\02.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\03.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\03.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\04.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\04.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\05.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\05.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\06.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\06.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\07.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\07.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\08.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\08.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\09.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\09.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\widget\\10.jpg",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\widget\\10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\xls.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\xls.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\img\\xlsx.html",
+      "PackagePath": "staticwebassets\\assetsadmin\\img\\xlsx.html"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\js\\app.js",
+      "PackagePath": "staticwebassets\\assetsadmin\\js\\app.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\assetsadmin\\js\\vendors.js",
+      "PackagePath": "staticwebassets\\assetsadmin\\js\\vendors.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\0520103e-fd6b-40d5-b9e0-95f0706f011a_f6572030-6af8-4245-91af-6a5d64e0ef31_e8a5e6c5-116c-4a51-8226-bdede0b525ea_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\0520103e-fd6b-40d5-b9e0-95f0706f011a_f6572030-6af8-4245-91af-6a5d64e0ef31_e8a5e6c5-116c-4a51-8226-bdede0b525ea_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\4c0aba1e-e328-4626-9034-666813bb3247_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\4c0aba1e-e328-4626-9034-666813bb3247_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\6d39d428-e835-4c10-8fd4-7ed5da1a0f24_Cove-port-coast-Black-Sea-Turkey-Amasra.webp",
+      "PackagePath": "staticwebassets\\images\\admin\\6d39d428-e835-4c10-8fd4-7ed5da1a0f24_Cove-port-coast-Black-Sea-Turkey-Amasra.webp"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\a669c71a-f73a-4180-be56-8655804de983_images.jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\a669c71a-f73a-4180-be56-8655804de983_images.jfif"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\c04a799c-4a8d-4619-aa71-21c0bd678d4d_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\c04a799c-4a8d-4619-aa71-21c0bd678d4d_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\d67eb335-01a2-4033-b73b-bc64f9baf914_Screenshot (2).png",
+      "PackagePath": "staticwebassets\\images\\admin\\d67eb335-01a2-4033-b73b-bc64f9baf914_Screenshot (2).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\e8a5e6c5-116c-4a51-8226-bdede0b525ea_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\e8a5e6c5-116c-4a51-8226-bdede0b525ea_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\ed0e9a89-df4b-452b-b3ab-853f937feff7_ef6c02a4-65bb-44ec-9ed0-88cab35e3ab5_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\ed0e9a89-df4b-452b-b3ab-853f937feff7_ef6c02a4-65bb-44ec-9ed0-88cab35e3ab5_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\ef6c02a4-65bb-44ec-9ed0-88cab35e3ab5_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\ef6c02a4-65bb-44ec-9ed0-88cab35e3ab5_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\f0021f56-5e41-4131-89b8-2a6ca762448d_Cove-port-coast-Black-Sea-Turkey-Amasra.webp",
+      "PackagePath": "staticwebassets\\images\\admin\\f0021f56-5e41-4131-89b8-2a6ca762448d_Cove-port-coast-Black-Sea-Turkey-Amasra.webp"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\f6572030-6af8-4245-91af-6a5d64e0ef31_e8a5e6c5-116c-4a51-8226-bdede0b525ea_download (1).png",
+      "PackagePath": "staticwebassets\\images\\admin\\f6572030-6af8-4245-91af-6a5d64e0ef31_e8a5e6c5-116c-4a51-8226-bdede0b525ea_download (1).png"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\images\\admin\\images.jfif",
+      "PackagePath": "staticwebassets\\images\\admin\\images.jfif"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\asp\\Documents\\newwork\\EccomerceWebApp\\EccomerceWebApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.EccomerceWebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.build.EccomerceWebApp.props",
+      "PackagePath": "build\\EccomerceWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.EccomerceWebApp.props",
+      "PackagePath": "buildMultiTargeting\\EccomerceWebApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net6.0\\staticwebassets\\msbuild.buildTransitive.EccomerceWebApp.props",
+      "PackagePath": "buildTransitive\\EccomerceWebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

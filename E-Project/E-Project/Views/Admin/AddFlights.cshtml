@@ -1,0 +1,58 @@
+﻿@model FlightViewModel
+
+@{
+    ViewData["Title"] = "AddFlights";
+    Layout = "~/Views/Shared/_LayoutAdmin.cshtml";
+}
+
+<h1>AddFlights</h1>
+
+<h4>Flight</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post" enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="Flight_Name" class="control-label"></label>
+                <input asp-for="Flight_Name" class="form-control" />
+                <span asp-validation-for="Flight_Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight_To_Time" class="control-label"></label>
+                <input asp-for="Flight_To_Time" class="form-control" />
+                <span asp-validation-for="Flight_To_Time" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight_To_Dest" class="control-label"></label>
+                <input asp-for="Flight_To_Dest" class="form-control" />
+                <span asp-validation-for="Flight_To_Dest" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight_From_Time" class="control-label"></label>
+                <input asp-for="Flight_From_Time" class="form-control" />
+                <span asp-validation-for="Flight_From_Time" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight_From_Dest" class="control-label"></label>
+                <input asp-for="Flight_From_Dest" class="form-control" />
+                <span asp-validation-for="Flight_From_Dest" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight_Price" class="control-label"></label>
+                <input asp-for="Flight_Price" class="form-control" />
+                <span asp-validation-for="Flight_Price" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Flight_Image" class="control-label"></label>
+                <input asp-for="Flight_Image" class="form-control" />
+                <span asp-validation-for="Flight_Image" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Add-Flights" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+

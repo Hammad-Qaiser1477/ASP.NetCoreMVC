@@ -1,0 +1,27 @@
+﻿@model IEnumerable<Product>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Price</th>
+            <th>Image</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ProductTitle</td>
+                <td>@item.ProductPrice</td>
+                <td><img src="~/images/@item.ProductImage" width="50" height="50" /></td>
+                <td>
+                    <a asp-controller="Home"  asp-action="EditProduct" asp-route-id="@item.ProductId">Edit</a> |
+                    <a asp-controller="Home" asp-action="DeleteProduct" asp-route-id="@item.ProductId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<a asp-action="AddProduct" class="btn btn-primary">Add New Product</a>

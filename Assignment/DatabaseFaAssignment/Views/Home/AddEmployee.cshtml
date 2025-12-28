@@ -1,0 +1,39 @@
+﻿@model Employee
+@{
+    ViewData["Title"] = "Add Employee";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link rel="stylesheet" href="~/css/styles.css" />
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="form-container">
+            <h1 class="animated-title">Add Employee</h1>
+            <form method="post" class="animated-form">
+                <div class="form-floating mb-3">
+                    <input type="text" asp-for="Name" class="form-control" />
+                    <label for="name" asp-for="Name">Name</label>
+                    <span asp-validation-for="Name" class="validation-text"></span>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="text" asp-for="Position" class="form-control" />
+                    <label for="position" asp-for="Position">Position</label>
+                    <span asp-validation-for="Position" class="validation-text"></span>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="number" asp-for="Salary" class="form-control" />
+                    <label for="salary" asp-for="Salary">Salary</label>
+                    <span asp-validation-for="Salary" class="validation-text"></span>
+                </div>
+                <button type="submit" class="btn btn-primary">Add</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

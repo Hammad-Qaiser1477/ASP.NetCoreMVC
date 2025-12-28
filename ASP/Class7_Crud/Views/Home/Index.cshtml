@@ -1,0 +1,34 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+            <h1 class="text-center text-info">Student Table Data</h1>
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Age</th>
+                        <th scope="col">Gender</th>
+                        <th scope="col">Batch</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in ViewBag.data)
+                    {                                         
+                        <tr>
+                            <th>@item.Id</th>
+                            <td>@item.Name</td>
+                            <td>@item.Age</td>
+                            <td>@item.Gender</td>
+                            <td>@item.Batch</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>   

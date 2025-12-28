@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Class6_SessionWork.props" />
+</Project>

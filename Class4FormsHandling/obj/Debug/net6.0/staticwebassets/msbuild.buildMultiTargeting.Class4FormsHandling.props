@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Class4FormsHandling.props" />
+</Project>

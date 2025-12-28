@@ -1,0 +1,7 @@
+---------------------view
+Create view productdetails
+AS
+SELECT pro_id,pro_name,pro_desc,pro_price,pro_img,cat_name
+from product
+join category
+on product.pro_catfk=category.cat_id;
